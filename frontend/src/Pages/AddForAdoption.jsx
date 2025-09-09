@@ -10,7 +10,7 @@ const PetOwnerForm = () => {
   const [loading, setLoading] = useState(true);
   
   const [formData, setFormData] = useState({
-    // Owner Information
+    // Owner Information showin
     ownerFirstName: '',
     ownerLastName: '',
     email: '',
@@ -56,7 +56,7 @@ const PetOwnerForm = () => {
           return;
         }
 
-        // Set the form data with user information
+        // Set the form data with user details
         setFormData(prevData => ({
           ...prevData,
           ownerFirstName: userData.name.split(' ')[0] || '',
