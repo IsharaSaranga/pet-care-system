@@ -11,7 +11,7 @@ export default function Login() {
   const navigate = useNavigate();
   const location = useLocation();
 
-  // Get the intended destination and its state from location state
+  // Get the intended destination and state
   const from = location.state?.from?.pathname || "/";
   const fromState = location.state?.from?.state;
 
@@ -38,7 +38,7 @@ export default function Login() {
           phoneNumber: data.phoneNumber,
           city: data.city,
         }));
-        // Navigate to the intended destination with its state
+        // Navigate to the intended destination
         navigate(from, { state: fromState, replace: true });
         window.location.reload();
       } else {
